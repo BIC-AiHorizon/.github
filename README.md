@@ -1,11 +1,11 @@
 # .github
 
 This repository hosts the organization profile for
-[BIC AI Horizon Community](https://github.com/bic-ai-horizon-community).
+[BIC AI Horizon Community](https://github.com/BIC-AiHorizon).
 
 - The profile shown on
-  [github.com/bic-ai-horizon-community](https://github.com/bic-ai-horizon-community)
+  [github.com/BIC-AiHorizon](https://github.com/BIC-AiHorizon)
   comes from [`profile/README.md`](profile/README.md).
 
 Community rules, licensing, and attribution guidelines live at
-[bic-ai-horizon-community.github.io](https://bic-ai-horizon-community.github.io/).
+[bic-aihorizon.github.io/bic-ai-horizon-community.github.io](https://bic-aihorizon.github.io/bic-ai-horizon-community.github.io/).
