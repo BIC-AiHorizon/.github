@@ -13,7 +13,7 @@ innovation in AI and software.
 ## Community Rules and Licensing
 
 All members and contributors follow our
-**[community rules and guidelines](https://bic-ai-horizon-community.github.io/)**:
+**[community rules and guidelines](https://github.com/BIC-AiHorizon/bic-ai-horizon-community.github.io)**:
 
 - **No unauthorized security testing** — no penetration testing or scanning
   without permission from the Dev Corps heads or the Community Steering Heads
