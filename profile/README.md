@@ -13,7 +13,7 @@ innovation in AI and software.
 ## Community Rules and Licensing
 
 All members and contributors follow our
-**[community rules and guidelines](https://bic-ai-horizon-community.github.io/)**:
+**[community rules and guidelines](https://bic-aihorizon.github.io/bic-ai-horizon-community.github.io/)**:
 
 - **No unauthorized security testing** — no penetration testing or scanning
   without permission from the Dev Corps heads or the Community Steering Heads
@@ -28,7 +28,7 @@ All members and contributors follow our
 
 By default, all public repositories of this organization are released under
 the **BIC AI Horizon Community License** — the full text is in the
-[LICENSE](https://github.com/bic-ai-horizon-community/bic-ai-horizon-community.github.io/blob/main/LICENSE)
+[LICENSE](https://github.com/BIC-AiHorizon/bic-ai-horizon-community.github.io/blob/main/LICENSE)
 file of our guidelines repository.
 
 - **You may** use, modify, and share the code for learning, research, and
@@ -40,24 +40,24 @@ file of our guidelines repository.
 
 ## Featured Repositories
 
-- **[Community Guidelines](https://bic-ai-horizon-community.github.io/)** —
+- **[Community Guidelines](https://bic-aihorizon.github.io/bic-ai-horizon-community.github.io/)** —
   rules, licensing, and attribution guidelines for all public repositories
-- **[Portfolio](https://github.com/bic-ai-horizon-community/portfolio)** —
+- **[Portfolio](https://github.com/BIC-AiHorizon/portfolio)** —
   community portfolio website
   ([live](https://aihorizon-omega.vercel.app/))
-- **[Registration](https://github.com/bic-ai-horizon-community/registration)** —
+- **[Registration](https://github.com/BIC-AiHorizon/registration)** —
   registration website for community events
   ([live](https://registration.aihorizon.workers.dev/))
-- **[Buzzer](https://github.com/bic-ai-horizon-community/buzzer-client)** —
+- **[Buzzer](https://github.com/BIC-AiHorizon/buzzer-client)** —
   buzzer app for community events
-  ([client](https://github.com/bic-ai-horizon-community/buzzer-client) ·
-  [server](https://github.com/bic-ai-horizon-community/buzzer-server))
-- **[Workshops](https://github.com/bic-ai-horizon-community/n8n-workshop)** —
+  ([client](https://github.com/BIC-AiHorizon/buzzer-client) ·
+  [server](https://github.com/BIC-AiHorizon/buzzer-server))
+- **[Workshops](https://github.com/BIC-AiHorizon/n8n-workshop)** —
   workshop materials (n8n, Gemini API, and more)
 
 Plus 2026 community projects — chatbots, object detection, RAG systems, and
 more — in our
-[repositories](https://github.com/orgs/bic-ai-horizon-community/repositories).
+[repositories](https://github.com/orgs/BIC-AiHorizon/repositories).
 
 ## Getting Involved
 
